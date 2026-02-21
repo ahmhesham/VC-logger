@@ -1,0 +1,11 @@
+{
+    "name": "VC-Logger",
+    "description": "Logs users joining/leaving your current voice channel.",
+    "authors": [
+        {
+            "name": "ahmhesham",
+            "id": "1229473464390520882"
+        }
+    ],
+    "main": "index.tsx"
+}
